@@ -1,0 +1,92 @@
+{
+  "name": "Sami Ahmed",
+  "role": "VLSI & AI Engineer",
+  "location": "Hyderabad, India",
+  "email": "samiahmed.ece@gmail.com",
+
+  "summary": "Final-year Electronics and Communication Engineering student specializing in VLSI design, RTL development, memristor-based architectures, AI/ML systems, and cloud-enabled applications. Strong foundation in digital electronics, computer architecture, and CMOS design with hands-on experience using industry-standard EDA tools. Aspiring to build a career in SoC and semiconductor engineering.",
+
+  "resume": {
+    "file": "/Sami_Ahmed_Resume.pdf"
+  },
+
+  "socials": {
+    "linkedin": "https://www.linkedin.com/in/sami-ahmed-2b4278268",
+    "github": "https://github.com/SamiAhmed432"
+  },
+
+  "education": {
+    "tenth": {
+      "board": "CBSE",
+      "school": "New Middle East International School, Riyadh",
+      "year": "2020",
+      "cgpa": "8.20"
+    },
+    "twelfth": {
+      "board": "CBSE",
+      "school": "International Indian School, Riyadh",
+      "year": "2022",
+      "cgpa": "8.00"
+    },
+    "bachelor": {
+      "degree": "Bachelor of Engineering",
+      "field": "Electronics and Communication Engineering",
+      "institution": "Muffakham Jah College of Engineering and Technology",
+      "duration": "2022 – 2026",
+      "cgpa": "7.75 (up to 3rd year)"
+    }
+  },
+
+  "skills": {
+    "VLSI": [
+      "Digital Electronics",
+      "Computer Architecture",
+      "RTL Design",
+      "Verilog HDL",
+      "CMOS Technology",
+      "PLL Design",
+      "Analog & Mixed-Signal Design",
+      "Memristor-Based Logic",
+      "Cadence Virtuoso",
+      "ModelSim",
+      "Xilinx Vivado"
+    ],
+    "AI_ML": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "TensorFlow",
+      "Computer Vision",
+      "OpenCV"
+    ],
+    "Cloud_IoT": [
+      "AWS Cloud",
+      "Google Cloud Platform",
+      "Linux Environment",
+      "Raspberry Pi",
+      "IoT Systems",
+      "Streamlit"
+    ]
+  },
+
+  "projects": [
+    {
+      "title": "FIFO Processor Design (RTL)",
+      "description": "Designed and verified a FIFO-based processor architecture using Verilog HDL with emphasis on synchronous design, data buffering, and timing accuracy.",
+      "tech": ["Verilog HDL", "RTL Design", "EDA Tools"],
+      "category": "VLSI"
+    },
+    {
+      "title": "Design and Optimization of Phase Locked Loop (PLL)",
+      "description": "Designed a complete PLL including PFD, Charge Pump, Loop Filter, and VCO using Cadence Virtuoso. Performed jitter, phase noise, and stability analysis.",
+      "tech": ["Cadence Virtuoso", "CMOS", "Analog Design"],
+      "category": "VLSI"
+    },
+    {
+      "title": "Sign Language Recognition System",
+      "description": "Developed an AI-based real-time sign language recognition system using computer vision and deep learning.",
+      "tech": ["Python", "TensorFlow", "OpenCV"],
+      "category": "AI"
+    }
+  ]
+}
